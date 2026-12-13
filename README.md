@@ -1,9 +1,10 @@
 <!--
-### Hi there 👋
+- Hi there 👋
 ### Chiu Chiyin is Cantonese pronunciation of my Chinese name 趙子賢
 ### I am algorithm engineer with physics background
-### I studied Physics at University of Göttingen, Data Science at University of Colorado and Computer Science at University of London
-### 📫 Find me at https://www.chiuchiyin.xyz/
+- I studied Physics at University of Göttingen, Data Science at University of Colorado and Computer Science at University of London
+- I am currently affiliated with Aitu Emboddied Intelligence Technology
+- 📫 Find me at https://www.chiuchiyin.xyz/
 
 
 **Chiuchiyin/Chiuchiyin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
