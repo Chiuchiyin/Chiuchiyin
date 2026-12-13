@@ -1,16 +1,17 @@
-<!--
+
 - Hi there 👋
-### Chiu Chiyin is Cantonese pronunciation of my Chinese name 趙子賢
-### I am algorithm engineer with physics background
 - I studied Physics at University of Göttingen, Data Science at University of Colorado and Computer Science at University of London
 - I am currently affiliated with Aitu Emboddied Intelligence Technology
+- :microscope: I have previously worked in Cardiology research
 - 📫 Find me at https://www.chiuchiyin.xyz/
 
-
+<!--
 **Chiuchiyin/Chiuchiyin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
-### :microscope: I have previously worked in Cardiology research
+### Chiu Chiyin is Cantonese pronunciation of my Chinese name 趙子賢
+### I am algorithm engineer with physics background
+### 
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
 - 👯 I’m looking to collaborate on ...
